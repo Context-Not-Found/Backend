@@ -1,3 +1,7 @@
 .envrc
 .devenv
 __pycache__
+
+poetry.lock
+config.bat
+node_modules
