@@ -1,3 +1,4 @@
+import utils.session
 from typing import Dict, Set
 import bcrypt
 from fastapi import (
